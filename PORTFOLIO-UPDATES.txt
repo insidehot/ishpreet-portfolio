@@ -1,0 +1,26 @@
+ISHpreet Singh Portfolio - Update Notes
+
+Included updates:
+- Hero layout rebuilt with a temporary portrait image placeholder.
+- Introduction and About layouts refined to avoid heading overlap/clipping.
+- About section keeps the six-year experience statistic.
+- Mobile navigation is now a full-screen, scrollable overlay with clear close control, numbered links, Escape-key support, and background scroll locking.
+- Contact section uses the supplied email address and WhatsApp number.
+- Contact form opens WhatsApp with the visitor's name, email, and project message prefilled.
+- LinkedIn, Behance, and Instagram contact links removed.
+- Added a floating WhatsApp contact shortcut.
+- Added subtle hero portrait and WhatsApp button motion, with reduced-motion support.
+- Existing page section order, galleries, artwork, project data, tool icons, and navigation destinations are retained.
+
+Replace the temporary hero portrait:
+Open src/components/sections/Hero.tsx and replace the image URL in the <img src="..."> with your own local public image path, e.g. /images/ishpreet-portrait.png. Put the image in public/images/.
+
+Contact details:
+Edit src/data/site.ts to change the email or WhatsApp number. WhatsApp must use country code and digits only (India: 91 followed by the mobile number).
+
+Run locally:
+1. npm install
+2. npm run dev
+3. npm run build (before deployment)
+
+Note: dependencies are not bundled in this ZIP. The build could not be completed in the editing environment because dependency installation timed out; run the build locally before deployment.

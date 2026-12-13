@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@import "@fontsource/anton/400.css";
+@import "@fontsource/space-grotesk/400.css";
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/700.css";
+@import "@fontsource/caveat/600.css";
+
+@theme {
+  --color-ink: #101010;
+  --color-paper: #F2F1EB;
+  --color-brand: #F0443E;
+  --color-grey: #D8D7D1;
+  --color-charcoal: #191919;
+  --font-display: "Anton", Impact, "Arial Narrow Bold", sans-serif;
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-hand: "Caveat", "Comic Sans MS", cursive;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-spin-slow: spin 18s linear infinite;
+  @keyframes float { 0%,100% { translate: 0 0; } 50% { translate: 0 -12px; } }
+}
+
+html { background: var(--color-ink); scroll-behavior: auto; }
+body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+.grid-paper {
+  background-color: var(--color-paper);
+  background-image: linear-gradient(rgba(16,16,16,.09) 1px, transparent 1px), linear-gradient(90deg, rgba(16,16,16,.09) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+.grid-dark {
+  background-color: var(--color-ink);
+  background-image: linear-gradient(rgba(242,241,235,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(242,241,235,.07) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+.font-display { font-family: var(--font-display); font-weight: 400; }
+.font-hand { font-family: var(--font-hand); font-weight: 600; }
+
+/* red outline around any transparent PNG/SVG cutout */
+.red-outline { filter: drop-shadow(5px 0 0 #F0443E) drop-shadow(-5px 0 0 #F0443E) drop-shadow(0 5px 0 #F0443E) drop-shadow(0 -5px 0 #F0443E); }
+
+.marquee-track { animation: marquee 30s linear infinite; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+.img-zoom { transition: transform .7s cubic-bezier(.2,.7,.2,1), filter .5s; }
+.group:hover .img-zoom { transform: scale(1.06) rotate(-.6deg); }
+.link-under { background: linear-gradient(currentColor, currentColor) 0 100% / 0 2px no-repeat; transition: background-size .35s; padding-bottom: 2px; }
+.link-under:hover, .link-under:focus-visible { background-size: 100% 2px; }
+
+:focus-visible { outline: 3px solid var(--color-brand); outline-offset: 3px; }
+::selection { background: var(--color-brand); color: var(--color-paper); }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track, .animate-float, .animate-spin-slow { animation: none !important; }
+  .img-zoom { transition: none; }
+}
+@media (hover: none) { .group:hover .img-zoom { transform: none; } }
+
+
+/* Portfolio polish: tactile paper, cleaner motion and deliberate interactions. */
+html { scroll-padding-top: 5.5rem; }
+body { text-rendering: optimizeLegibility; }
+::selection { background: var(--color-brand); color: var(--color-paper); }
+
+.hero-editorial { isolation: isolate; }
+.hero-title { position: relative; z-index: 1; }
+.hero-orbit { animation: orbit-breathe 12s ease-in-out infinite alternate; }
+.hero-glow { animation: glow-breathe 8s ease-in-out infinite alternate; }
+@keyframes orbit-breathe { from { transform: translate(-50%, -50%) scale(.96); opacity: .55; } to { transform: translate(-50%, -50%) scale(1.04); opacity: 1; } }
+@keyframes glow-breathe { from { opacity: .45; } to { opacity: .9; } }
+
+:where(a, button, input, textarea, select) { -webkit-tap-highlight-color: transparent; }
+a, button { touch-action: manipulation; }
+button:disabled { cursor: not-allowed; }
+
+/* More intentional image and card feedback across the existing galleries. */
+.group img { backface-visibility: hidden; }
+img { color: transparent; }
+
+@media (max-width: 640px) {
+  .hero-editorial { min-height: 92svh; }
+  .hero-editorial .hero-title { letter-spacing: -.055em; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+
+/* Hero portrait placeholder and tactile portfolio interactions. */
+.hero-portrait-wrap { isolation: isolate; }
+.hero-portrait { transform: rotate(1.5deg); transition: transform .65s cubic-bezier(.2,.7,.2,1), box-shadow .65s; }
+.hero-portrait-wrap:hover .hero-portrait { transform: rotate(0deg) translateY(-5px); box-shadow: 16px 16px 0 #F0443E; }
+.hero-portrait img { display: block; }
+.whatsapp-float::before { content: ""; position: absolute; inset: -5px; border: 1px solid rgba(18,140,126,.5); border-radius: 9999px; animation: whatsapp-pulse 2.6s ease-out infinite; }
+@keyframes whatsapp-pulse { 0% { transform: scale(.88); opacity: .8; } 100% { transform: scale(1.45); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .whatsapp-float::before { animation: none; } .hero-portrait { transition: none; } }
