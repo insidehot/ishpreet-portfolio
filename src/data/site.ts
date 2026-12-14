@@ -6,7 +6,7 @@ export const site = {
   years: 6,
   company: "InsideHost",
   companyUrl: "https://www.insidehost.in",
-  email: "ishpreesaluja2004@gmail.com",
+  email: "ishpreetsaluja2004@gmail.com",
   whatsapp: "917009842667",
   skills: [
     "Graphic Design", "YouTube Thumbnail Design", "Social Media Creatives",

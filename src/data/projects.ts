@@ -41,13 +41,13 @@ const social: Project[] = [
 
 const thumbnails: Project[] = [
   mk("thumb-gta", "thumbnail", "Vice City — GTA VI", "A cinematic look at the next chapter.", "/images/thumbnails/Vice City Sunset_ Everything We Know (1).png", "16/9", "GTA VI Vice City YouTube thumbnail", { subcategory: "gaming" }),
-  mk("thumb-kashmir", "thumbnail", "The Kashmir Story", "Documentary thumbnail study.", "/images/thumbnails/The Kashmir Story_ A Documentary Collage.png", "16/9", "The Kashmir Story documentary thumbnail", { subcategory: "documentary" }),
+  mk("thumb-kashmir", "thumbnail", "The Rise of Netflix", "Documentary thumbnail study.", "/images/thumbnails/The Kashmir Story_ A Documentary Collage.png", "16/9", "The Kashmir Story documentary thumbnail", { subcategory: "documentary" }),
   mk("thumb-pubg", "thumbnail", "PUBG Mobile — Next Update", "Gaming update thumbnail.", "/images/thumbnails/PUBG Mobile Next Update Poster.png", "16/9", "PUBG Mobile update thumbnail", { subcategory: "gaming" }),
   mk("thumb-pizza", "thumbnail", "Loaded Chicken Pizza", "Food thumbnail with an appetising composition.", "/images/thumbnails/Loaded Chicken Pizza Delight.png", "16/9", "Loaded chicken pizza thumbnail", { subcategory: "food" }),
-  mk("thumb-chicken", "thumbnail", "Juicy & Spicy Grilled Chicken", "Food thumbnail study.", "/images/thumbnails/Juicy & Spicy Grilled Chicken.png", "16/9", "Grilled chicken thumbnail", { subcategory: "food" }),
-  mk("thumb-neet", "thumbnail", "NEET Paper Leak Scandal", "Educational news thumbnail.", "/images/thumbnails/NEET Paper Leak Scandal Collage.png", "16/9", "NEET paper leak thumbnail", { subcategory: "education" }),
+  mk("thumb-chicken", "thumbnail", "Street Food hidden in Dehli", "Food thumbnail study.", "/images/thumbnails/Juicy & Spicy Grilled Chicken.png", "16/9", "Grilled chicken thumbnail", { subcategory: "food" }),
+  mk("thumb-neet", "thumbnail", "The Lost Child", "Educational news thumbnail.", "/images/thumbnails/NEET Paper Leak Scandal Collage.png", "16/9", "NEET paper leak thumbnail", { subcategory: "education" }),
   mk("thumb-kfold", "thumbnail", "K-Fold Cross Validation", "Machine learning explainer thumbnail.", "/images/thumbnails/K-Fold Cross-Validation Explained.png", "16/9", "K-fold cross validation thumbnail", { subcategory: "education" }),
-  mk("thumb-hacking", "thumbnail", "Cyberpunk Hacking Explained", "Technology documentary thumbnail.", "/images/thumbnails/Cyberpunk Hacking Explained.png", "16/9", "Cyberpunk hacking thumbnail", { subcategory: "documentary" }),
+  mk("thumb-hacking", "thumbnail", "Pablo Escobar", "Technology documentary thumbnail.", "/images/thumbnails/Cyberpunk Hacking Explained.png", "16/9", "Cyberpunk hacking thumbnail", { subcategory: "documentary" }),
 ];
 
 const experiments: Project[] = [
